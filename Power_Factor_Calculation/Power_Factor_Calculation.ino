@@ -1,6 +1,6 @@
 //General Variables % Constants
-#define VOLTAGE_SENSOR A0
-#define CURRENT_SENSOR A1
+#define VOLTAGE_SENSOR A1
+#define CURRENT_SENSOR A0
 #define V_REF 4.5
 #define ADC_FULL_SCALE 1024.0
 #define WINDOWED_SAMPLES 400
