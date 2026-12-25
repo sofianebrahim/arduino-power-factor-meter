@@ -29,8 +29,8 @@ Upload `Power_Factor_Calculation.ino` and use 115200 baud.
 | `V_REF` | 4.5 | Measure the Arduino ADC reference voltage (usually the 5V pin) |
 | `R_TOP`, `R_BOTTOM` | 96.2, 9.7 | Measured values of your divider resistors (kΩ) |
 | `TRANSFORMER_RATIO` | 235.0 / 13.4 | Measured input / output voltage of your transformer |
-| `VOLTAGE_CALIBRATION_FACTOR` | 0.918 | New = old × (multimeter Vrms / Arduino Vrms) |
-| `ampsPerVolt` | 1.601110363 | New = old × (multimeter Irms / Arduino Irms) |
+| `VOLTAGE_CALIBRATION_FACTOR` | 0.918 | TrueV = (VOLTAGE_CALIBRATION_FACTOR * Arduino Vrms) |
+| `ampsPerVolt` | 1.601110363 | TrueI = (ampsPerVolt * Arduino Irms) |
 | `phaseDelaySamples` | -8 | Tune with a resistive load until PF is close to 1 |
 
 The sampling rate differs between plotting and printing modes, so tune the phase delay in the mode you measure with.
